@@ -1,0 +1,4 @@
+﻿Fecha;Tipo;Categoria;Descripcion;Monto;Saldo;Referencia
+12/10/2025 20:50;pago_servicio;Pagos de Servicios;Pago de servicio Servicio de Agua Potable de Arequipa;45,5;54,5;PAG-SEAL-20251012155046
+12/10/2025 20:50;retiro;Retiros;aaa;1000,0;100,0;RET-1-20251012155020
+12/10/2025 20:50;deposito;Ingresos;;1000,0;1100,0;DEP-1-20251012155001

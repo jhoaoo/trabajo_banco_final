@@ -1,0 +1,38 @@
+[2025-10-12 15:49:31] Correo enviado a Jhoaoollerena@gmail.com - Asunto: ¡Bienvenido al Sistema Bancario Perú! - Registro Exitoso
+[2025-10-12 15:49:41] Registro exitoso - Usuario: jhoaoo
+[2025-10-12 15:49:53] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 15:50:01] Depósito - Cuenta: 001-00000001 - Monto: $1000.00
+[2025-10-12 15:50:04] Correo enviado a Jhoaoollerena@gmail.com - Asunto: Notificación de deposito - Sistema Bancario Perú
+[2025-10-12 15:50:20] Retiro - Cuenta: 001-00000001 - Monto: $1000.00
+[2025-10-12 15:50:23] Correo enviado a Jhoaoollerena@gmail.com - Asunto: Notificación de retiro - Sistema Bancario Perú
+[2025-10-12 15:50:46] Pago servicio - Cuenta: 001-00000001 - Servicio: SEAL - Monto: $45.50
+[2025-10-12 15:50:50] Correo enviado a Jhoaoollerena@gmail.com - Asunto: Notificación de pago_servicio - Sistema Bancario Perú
+[2025-10-12 15:51:19] Consulta de historial - Cuenta: 001-00000001
+[2025-10-12 15:51:25] Cierre de sesion - Usuario: jhoaoo
+[2025-10-12 15:52:04] Registro fallido - Usuario: elva
+[2025-10-12 15:52:54] Registro fallido - Usuario: elva
+[2025-10-12 15:53:49] Correo enviado a Elvael@gmail.com - Asunto: ¡Bienvenido al Sistema Bancario Perú! - Registro Exitoso
+[2025-10-12 15:53:59] Registro exitoso - Usuario: elva
+[2025-10-12 15:54:48] Registro fallido - Usuario: elca
+[2025-10-12 15:54:59] Inicio de sesion exitoso - Usuario: elva
+[2025-10-12 15:55:06] Depósito - Cuenta: 001-00000002 - Monto: $1000.00
+[2025-10-12 15:55:10] Correo enviado a Elvael@gmail.com - Asunto: Notificación de deposito - Sistema Bancario Perú
+[2025-10-12 15:55:41] Transferencia - Desde: 001-00000002 - Hacia: 001-00000001 - Monto: $1000.00
+[2025-10-12 15:55:44] Correo enviado a Elvael@gmail.com - Asunto: Notificación de transferencia - Sistema Bancario Perú
+[2025-10-12 15:55:47] Correo enviado a Jhoaoollerena@gmail.com - Asunto: Notificación de transferencia - Sistema Bancario Perú
+[2025-10-12 15:56:10] Cierre de sesion - Usuario: elva
+[2025-10-12 15:59:48] Correo enviado a quispe@unsa.edu.pe - Asunto: ¡Bienvenido al Sistema Bancario Perú! - Registro Exitoso
+[2025-10-12 15:59:58] Registro exitoso - Usuario: jhoan
+[2025-10-12 16:08:28] Registro fallido - Usuario: Bruno
+[2025-10-12 16:09:22] Correo enviado a brunovrocchetti@gmail.com - Asunto: ¡Bienvenido al Sistema Bancario Perú! - Registro Exitoso
+[2025-10-12 16:09:32] Registro exitoso - Usuario: Bruno
+[2025-10-12 16:25:15] Inicio de sesión exitoso - Usuario: jhoaoo
+[2025-10-12 16:25:48] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 16:26:37] Cierre de sesion - Usuario: jhoaoo
+[2025-10-12 16:30:31] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 16:35:38] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 16:44:08] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 16:45:20] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 16:50:29] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 16:52:22] Inicio de sesion exitoso - Usuario: jhoaoo
+[2025-10-12 16:52:48] Inicio de sesion exitoso - Usuario: jhoaoo
