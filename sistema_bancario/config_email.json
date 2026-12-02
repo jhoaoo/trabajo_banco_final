@@ -1,8 +1,8 @@
 {
     "smtp_server": "smtp.gmail.com",
     "smtp_port": 587,
-    "sender_email": "jhoaoollerena@gmail.com",
-    "sender_password": "pdou eigl ucni izqr",
+    "sender_email": "",
+    "sender_password": "",
     "use_tls": true,
-    "enviar_correos": true
+    "enviar_correos": false
 }
